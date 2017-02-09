@@ -34,7 +34,11 @@ Assumption and scenario of dataset:
 Chimp island is divided in 5 x 5 grid and labeled all 25 grid of location coordinate such as 1.1,1.2,1.3...5.5,
 then in each location grid, we gather probability of 6 chimpanzees drinking water.(You can see grid lablel and six probability ) 
 
-From linear regression model we can predict and drinking habit of all six chimpanzees and build water ponds and fountains from the predication of data model
+Parameter 1 : GPS location index
+
+Parameter 2 : Probability of chimpanzee drinking in that area (0 to 1 - probability value)
+
+Predication : From linear regression model we can predict the drinking habit of all six chimpanzees and build water ponds and fountains from the predication of data model
 
 _Input:(Location grid and Probability of drinking habit)_
 
@@ -44,10 +48,18 @@ _Output:_
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_3/Documentation/output1.png)
 
+_**2. K-Means clustering**_
+
+Clustering all six individual chimpanzee's GPS cordinate for feeding habit all over the chimp island based on previous kind of grid location.
+
+_Input:(Location grid of feeding habit)_
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_3/Documentation/input2.png)
 
+_Output:_
+
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_3/Documentation/output2.png)
+
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_3/Documentation/output3.png)
 
