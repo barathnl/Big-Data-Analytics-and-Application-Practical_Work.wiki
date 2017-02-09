@@ -7,6 +7,8 @@
 ***
 **Question**
 
+# **Spark programming**
+
 _**Write a spark program for the following Machine Learning Tasks**_
 
 A group of primatologists wants to study the details of the daily movement, activities, and interactions of 
@@ -60,8 +62,24 @@ _Output:_
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_3/Documentation/output2.png)
 
+# _**Video Annotation:**_
+
+Build a simple application to give the summary of a video by 
+using Clarifai API. Using OpenImg 
+Library to the key-frame images from the clarifai API. 
+
+_Summarized the whole video into three summary_
+
+1.Giving the summary all UNIQUE label only out of total label
+
+2.Presenting all top confidence score in order of highest to lowest , also summarizing where that confidence score is found in which image 
+
+3.Presenting the above mentioned summary in image from larger to smaller fontsize based on confidence score
+
+Summary(1 & 2) as Text : 
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_3/Documentation/output3.png)
 
+Summary(3) in Image
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_3/Documentation/output4.png)
 
