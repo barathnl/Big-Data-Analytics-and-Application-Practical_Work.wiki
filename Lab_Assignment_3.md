@@ -76,10 +76,11 @@ _Summarized the whole video into three summary_
 
 3.Presenting the above mentioned summary in image from larger to smaller fontsize based on confidence score
 
-Summary(1 & 2) as Text : 
+_Summary(1 & 2) as Text : _
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_3/Documentation/output3.png)
 
-Summary(3) in Image
+_Summary(3) in Image:_
+
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_3/Documentation/output4.png)
 
