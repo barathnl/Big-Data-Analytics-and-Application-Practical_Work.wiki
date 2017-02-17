@@ -32,15 +32,32 @@ Create your own dataset for Image Classification Problem.Use the workflow as dis
         println("-- " + list.size)
         list
       }
-}.reduce((x, y) => x ::: y)`
+}.reduce((x, y) => x ::: y)
+`
 
 **Screen-shot of created Key descriptor of my dataset - Global Warming:**
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_4/Documentation/1.png)
 
+
+***
+
+**Step 2** - Computing K mean 
+
+`// Cluster the data into {#400} classes using KMeans
+    val numClusters = 400
+    val numIterations = 20
+    val clusters = KMeans.train(parsedData, numClusters, numIterations)
+    // Evaluate clustering by computing Within Set Sum of Squared Errors
+    val WSSSE = clusters.computeCost(parsedData)
+println("Within Set Sum of Squared Errors = " + WSSSE)`  
+
 **Screen-shot of created Kmean of my dataset - Global Warming:**
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_4/Documentation/2.png)
+
+
+***
 
 **Screen-shot of created Histogram of my dataset - Global Warming:**
 
