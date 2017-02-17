@@ -16,9 +16,18 @@ Create your own dataset for Image Classification Problem.Use the workflow as dis
 
 _**Solution**_
 
+Data Set - BDAA Project - Global Warming
+Data Category - 5 category in Global Warming as Below
+
+**Screen-shot of created Key descriptor of my dataset - Global Warming:**
+
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_4/Documentation/1.png)
 
+**Screen-shot of created Kmean of my dataset - Global Warming:**
+
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_4/Documentation/2.png)
+
+**Screen-shot of created Histogram of my dataset - Global Warming:**
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_4/Documentation/3.png)
 
