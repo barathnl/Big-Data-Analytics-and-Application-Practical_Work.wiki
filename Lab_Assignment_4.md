@@ -98,12 +98,17 @@ Screen-shot - Decision Tree Generated successfully
 
 ***
 
+**Step 5** - Predication test data set
+
 **Screen-shot of predication of test dataset:**
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_4/Documentation/6.png)
 
 
 ***
+
+**Step 6** - Computing Accuracy 
+
 
 **Screen-shot of Accuracy Level of test dataset:**
 
