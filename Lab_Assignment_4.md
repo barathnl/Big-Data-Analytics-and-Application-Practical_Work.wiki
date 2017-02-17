@@ -14,10 +14,25 @@ _**Write a spark program for the following Machine Learning Tasks.**_
 Create your own dataset for Image Classification Problem.Use the workflow as discussed in the Tutorial 
 4 Session using Decision Tree Algorithm. Report the accuracy and confusion matrix obtained.In  the  Wiki  Page,  include  a  brief  description  of  your  dataset  and  purpose  behind  image  classification problem 
 
-_**Solution**_
+## _**Solution**_
 
-Data Set - BDAA Project - Global Warming
-Data Category - 5 category in Global Warming as Below
+**Data Set** - BDAA Project - Global Warming
+
+**Data Category** - 5 category in Global Warming as Below
+
+
+***
+
+**Step 1** - Creating the key descriptor from my train data set of global warming 
+
+`val data = images.map {
+      case (name, contents) => {
+        val desc = ImageUtils.descriptors(name.split("file:/")(1))
+        val list = ImageUtils.matToString(desc)
+        println("-- " + list.size)
+        list
+      }
+}.reduce((x, y) => x ::: y)`
 
 **Screen-shot of created Key descriptor of my dataset - Global Warming:**
 
