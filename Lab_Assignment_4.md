@@ -59,6 +59,20 @@ println("Within Set Sum of Squared Errors = " + WSSSE)`
 
 ***
 
+**Step 3** - Computing Histogram by SIFT
+
+`    val data = images.map {
+      case (name, contents) => {
+        val vocabulary = ImageUtils.vectorsToMat(kMeansCenters.value)
+        val desc = ImageUtils.bowDescriptors(name.split("file:/")(1), vocabulary)
+        val list = ImageUtils.matToString(desc)
+        println("-- " + list.size)
+        val segments = name.split("/")
+        val cat = segments(segments.length - 2)
+        List(categories.value.indexOf(cat) + "," + list(0))
+      }
+}.reduce((x, y) => x ::: y)`
+
 **Screen-shot of created Histogram of my dataset - Global Warming:**
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_4/Documentation/3.png)
