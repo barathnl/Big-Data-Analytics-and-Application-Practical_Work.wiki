@@ -31,11 +31,21 @@ Data Category - 5 category in Global Warming as Below
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_4/Documentation/3.png)
 
+**Screen-shot of created DecisionTreeModel Matrix of my dataset - Global Warming:**
+
+Screen-shot - Decision Tree Matrix
+
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_4/Documentation/4.png)
+
+Screen-shot - Decision Tree Generated successfully
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_4/Documentation/5.png)
 
+**Screen-shot of predication of test dataset:**
+
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_4/Documentation/6.png)
+
+**Screen-shot of Accuracy Level of test dataset:**
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_4/Documentation/7.png)
 
