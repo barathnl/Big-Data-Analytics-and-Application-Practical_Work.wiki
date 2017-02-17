@@ -77,6 +77,14 @@ println("Within Set Sum of Squared Errors = " + WSSSE)`
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_4/Documentation/3.png)
 
+***
+
+**Step 4** - Computing DecisionTreeModel
+
+`val model = DecisionTree.trainClassifier(training, numClasses, categoricalFeaturesInfo, impurity, maxDepth, maxBins)`
+
+`val DecisionTreeModel = DecisionTree.trainClassifier(parsedData, numClasses, categoricalFeaturesInfo, bestimpurity, bestmaxdepth, maxBins)`
+
 **Screen-shot of created DecisionTreeModel Matrix of my dataset - Global Warming:**
 
 Screen-shot - Decision Tree Matrix
@@ -87,9 +95,15 @@ Screen-shot - Decision Tree Generated successfully
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_4/Documentation/5.png)
 
+
+***
+
 **Screen-shot of predication of test dataset:**
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_4/Documentation/6.png)
+
+
+***
 
 **Screen-shot of Accuracy Level of test dataset:**
 
