@@ -111,6 +111,11 @@ Screen-shot - Decision Tree Generated successfully
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_5/Documentation/8.png)
 
+
+***
+
+***
+
 # **2) Client Application using Spark API**
 
 Write a client application using the Spark API to connecting between Spark and your client. Your 
@@ -118,9 +123,19 @@ client can be either Web application or Android application. Refer to Tutorial 5
 
 ## _**Solution**_
 
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_5/Documentation/9.png)
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_5/Documentation/10.png)
+
 # **3) Google Conversion Actions API**
 
 Build a simple application to have a conversion using Google Conversation Actions API about the 
 summary you had generated about your video. Refer to Tutorial 5 Conversion Actions API tutorial
 
 ## _**Solution**_
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_5/Documentation/11.png)
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_5/Documentation/12.png)
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_5/Documentation/13.png)
