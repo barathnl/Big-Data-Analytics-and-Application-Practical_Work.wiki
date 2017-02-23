@@ -123,6 +123,8 @@ client can be either Web application or Android application. Refer to Tutorial 5
 
 ## _**Solution**_
 
+Predicting the image for my dataset-Global warming
+
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_5/Documentation/9.png)
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_5/Documentation/10.png)
@@ -134,8 +136,14 @@ summary you had generated about your video. Refer to Tutorial 5 Conversion Actio
 
 ## _**Solution**_
 
+API.AI Dashboard: 
+
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_5/Documentation/11.png)
 
+Welcome intent :
+
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_5/Documentation/12.png)
+
+Summary intent: 
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_5/Documentation/13.png)
