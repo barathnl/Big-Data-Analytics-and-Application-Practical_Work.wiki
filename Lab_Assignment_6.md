@@ -46,8 +46,14 @@ Write an Android application
 
 ## _**Solution**_
 
+Clarifai API android home Page
+
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_6/Documentation/6.png)
 
+Uploading video/Image for Image classification and object
+
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_6/Documentation/5.png)
+
+Result fetched from Clarifai API
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_6/Documentation/7.png)
