@@ -17,13 +17,23 @@ Random Forest, Naïve Bayes). Report the accuracy and confusion matrix obtained.
 
 ## _**Solution**_
 
+**Data Set** - Tourist Places across Europe
+
+Spark program is able to do image classification and object detection of tourist place video by detecting only the main building architecture as below : 
+
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_6/Documentation/1.png)
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_6/Documentation/2.png)
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_6/Documentation/3.png)
 
+Decision tree model confusion matrix and Accuracy 
+
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_6/Documentation/4.png)
+
+Random forest model confusion matrix and Accuracy 
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_6/Documentation/8.png)
 
 
 ***
