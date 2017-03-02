@@ -15,8 +15,29 @@ Create   your   own   dataset   for   Image   Classification/Object   Detection 
 classification/object  detection  task  using  at  least  two  classification  algorithms  (e.g.,  Decision  Tree, 
 Random Forest, Naïve Bayes). Report the accuracy and confusion matrix obtained. 
 
+## _**Solution**_
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_6/Documentation/1.png)
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_6/Documentation/2.png)
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_6/Documentation/3.png)
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_6/Documentation/4.png)
+
+
+***
+
 # **2) Android Application using Spark API/Clarifei API**
 
 Write an Android application  
 1) Image classification (fuzzy) and object detection through the Spark API   
 2) Image classification/object detection using Clarifei API https://www.clarifai.com/api 
+
+## _**Solution**_
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_6/Documentation/6.png)
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_6/Documentation/5.png)
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_6/Documentation/7.png)
