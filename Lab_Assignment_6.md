@@ -10,3 +10,13 @@
 # **1) Spark programming**
 
 _**Write a spark program for the following Machine Learning Tasks.**_
+
+Create   your   own   dataset   for   Image   Classification/Object   Detection   Problem.   Handle   fuzzy 
+classification/object  detection  task  using  at  least  two  classification  algorithms  (e.g.,  Decision  Tree, 
+Random Forest, Naïve Bayes). Report the accuracy and confusion matrix obtained. 
+
+# **2) Android Application using Spark API/Clarifei API**
+
+Write an Android application  
+1) Image classification (fuzzy) and object detection through the Spark API   
+2) Image classification/object detection using Clarifei API https://www.clarifai.com/api 
