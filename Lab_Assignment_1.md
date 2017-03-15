@@ -1,8 +1,8 @@
-###Name : Barath Naravula Loganathan
+## Name : Barath Naravula Loganathan
 
-###UMKC Student ID : 16628941
+### UMKC Student ID : 16628941
 
-###Class Student ID : 28
+### Class Student ID : 28
 
 ***
 **Create GitHub Account**
