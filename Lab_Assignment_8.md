@@ -78,3 +78,14 @@ Spatial Audio:
     Log.i(TAG, "onSurfaceChanged");
 }
 `
+
+`public void run() {                
+                gvrAudioEngine.preloadSoundFile(OBJECT_SOUND_FILE);
+                sourceId = gvrAudioEngine.createSoundObject(OBJECT_SOUND_FILE);
+                gvrAudioEngine.setSoundObjectPosition(
+                    sourceId, modelPosition[0], modelPosition[1], modelPosition[2]);
+                gvrAudioEngine.playSound(sourceId, true /* looped playback */);               
+                gvrAudioEngine.preloadSoundFile(SUCCESS_SOUND_FILE);
+              }
+            })
+.start();`
