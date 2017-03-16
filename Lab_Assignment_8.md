@@ -102,3 +102,13 @@ For implementation of Additional feature (Spatial Audio,Head Tracking,User input
     gvrAudioEngine.update();
     checkGLError("onReadyToDraw");
 }`
+
+User Input Handling:
+
+`private boolean isLookingAtObject() {
+    Matrix.multiplyMM(modelView, 0, headView, 0, modelCube, 0);
+    Matrix.multiplyMV(tempPosition, 0, modelView, 0, POS_MATRIX_MULTIPLY_VEC, 0);
+    float pitch = (float) Math.atan2(tempPosition[1], -tempPosition[2]);
+    float yaw = (float) Math.atan2(tempPosition[0], -tempPosition[2]);
+    return Math.abs(pitch) < PITCH_LIMIT && Math.abs(yaw) < YAW_LIMIT;
+}`
