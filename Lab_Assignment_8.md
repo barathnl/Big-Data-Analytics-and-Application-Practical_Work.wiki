@@ -43,3 +43,15 @@ Part 2:
 
 Part 3:
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_8/Documentation/6.png)
+
+Other Screen shots:
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_8/Documentation/7.png)
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_8/Documentation/8.png)
+
+For implementation of Additional feature (Spatial Audio,Head Tracking,User input event handling,game), developed and extended the treasure hunt game as below where you need to find the cube in space
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_8/Documentation/10.png)
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_8/Documentation/12.png)
