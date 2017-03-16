@@ -16,7 +16,7 @@ Write a TensorFlow program for the following Task. a. Implement SoftMax Classifi
 
 **DataSet:** Image of binary **0** and **1** image in black background.
 
-![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_8/Documentation/1.png)
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_8/Documentation/11.png)
 
 Training the train dataset : SUCCESS
 
