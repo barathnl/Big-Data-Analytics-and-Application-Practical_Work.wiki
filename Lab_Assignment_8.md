@@ -55,3 +55,26 @@ For implementation of Additional feature (Spatial Audio,Head Tracking,User input
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_8/Documentation/10.png)
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_8/Documentation/12.png)
+
+Spatial Audio:
+
+`
+@Override
+  public void onPause() {
+    gvrAudioEngine.pause();
+    super.onPause();
+  }
+  @Override
+  public void onResume() {
+    super.onResume();
+    gvrAudioEngine.resume();
+  }
+  @Override
+  public void onRendererShutdown() {
+    Log.i(TAG, "onRendererShutdown");
+  }
+  @Override
+  public void onSurfaceChanged(int width, int height) {
+    Log.i(TAG, "onSurfaceChanged");
+}
+`
