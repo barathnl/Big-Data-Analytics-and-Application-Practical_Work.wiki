@@ -27,3 +27,19 @@ c.User input event handling
 d.Game
 
 ## _**Solution**_
+
+**Data Set** - BDAA Project - Climate Change VR
+ 
+**Data Type** - 360 video of Climate Change
+
+Following three screen shot is 360 view of Climate change dataset related to our project.
+Note : Part 1,2,3 screen shot is single view of 360 split into three images
+ 
+Part 1:
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_8/Documentation/5.png)
+
+Part 2:
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_8/Documentation/4.png)
+
+Part 3:
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_8/Documentation/6.png)
