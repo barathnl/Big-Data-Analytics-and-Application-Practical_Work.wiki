@@ -89,3 +89,16 @@ For implementation of Additional feature (Spatial Audio,Head Tracking,User input
               }
             })
 .start();`
+
+**Head Tracking:**
+
+`public void onNewFrame(HeadTransform headTransform) {
+    setCubeRotation();
+    Matrix.setLookAtM(camera, 0, 0.0f, 0.0f, CAMERA_Z, 0.0f, 0.0f, 0.0f, 0.0f, 1.0f, 0.0f);
+    headTransform.getHeadView(headView, 0);
+    headTransform.getQuaternion(headRotation, 0);
+    gvrAudioEngine.setHeadRotation(
+        headRotation[0], headRotation[1], headRotation[2], headRotation[3]);    
+    gvrAudioEngine.update();
+    checkGLError("onReadyToDraw");
+}`
