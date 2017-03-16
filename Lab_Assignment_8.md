@@ -14,6 +14,26 @@ Write a TensorFlow program for the following Task. a. Implement SoftMax Classifi
 
 ## _**Solution**_
 
+**DataSet:** Image of binary **0** and **1** image in black background.
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_8/Documentation/1.png)
+
+Training the train dataset : SUCCESS
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_8/Documentation/1.png)
+
+Testing the dataset : SUCCESS
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_8/Documentation/2.png)
+
+Tensor Board - Historgram
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_8/Documentation/3a.png)
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_8/Documentation/3b.png)
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_8/Documentation/3c.png)
+
 # **2)  Google Cardboard App**
 
 Develop a Cardboard App that is relevant to your own project360 Video Viewer with an additional feature such as  
