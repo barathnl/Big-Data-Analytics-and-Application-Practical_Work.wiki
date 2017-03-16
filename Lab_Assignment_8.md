@@ -56,7 +56,7 @@ For implementation of Additional feature (Spatial Audio,Head Tracking,User input
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_8/Documentation/12.png)
 
-Spatial Audio:
+**Spatial Audio:**
 
 `
 @Override
