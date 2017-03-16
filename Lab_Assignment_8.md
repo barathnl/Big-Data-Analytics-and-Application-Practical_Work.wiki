@@ -103,7 +103,7 @@ For implementation of Additional feature (Spatial Audio,Head Tracking,User input
     checkGLError("onReadyToDraw");
 }`
 
-User Input Handling:
+**User Input Handling:**
 
 `private boolean isLookingAtObject() {
     Matrix.multiplyMM(modelView, 0, headView, 0, modelCube, 0);
