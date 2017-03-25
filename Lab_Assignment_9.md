@@ -44,3 +44,5 @@ b.Question answering for images
 c.Connect it to Clarifai API or Spark API 
 
 ## _**Solution**_
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_9/Documentation/4.png)
