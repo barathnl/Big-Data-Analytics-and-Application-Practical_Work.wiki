@@ -20,7 +20,7 @@ c.Report Confusion Matrix for training and validation/testing.
 
 ## _**Solution**_
 
-_**Project DataSet - **_
+
 
 # **2) Web-based Application**
 
