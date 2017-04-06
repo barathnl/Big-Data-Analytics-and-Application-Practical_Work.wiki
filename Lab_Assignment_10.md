@@ -20,11 +20,21 @@ c.Report Confusion Matrix for training and validation/testing.
 
 ## _**Solution**_
 
+Project dataset - Climate Change(glacier melting,deforestation,)
+
+Accuracy : 87.5%
+
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_10/Documentation/1.png)
+
+labels generated from image
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_10/Documentation/2.png)
 
+testing the model with test image 
+
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_10/Documentation/3.png)
+
+Below are visualisation for both train and validation
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_10/Documentation/8.png)
 
@@ -42,7 +52,11 @@ b.Connect the web application to TensorFlow API
 
 ## _**Solution**_
 
+Program reporting accuracy based on UI selection of image by connecting to TensorFlow API
+
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_10/Documentation/5.png)
+
+Web Application
 
 ![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_10/Documentation/4.png)
 
