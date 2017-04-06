@@ -20,7 +20,17 @@ c.Report Confusion Matrix for training and validation/testing.
 
 ## _**Solution**_
 
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_10/Documentation/1.png)
 
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_10/Documentation/2.png)
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_10/Documentation/3.png)
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_10/Documentation/8.png)
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_10/Documentation/9.png)
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_10/Documentation/10.png)
 
 # **2) Web-based Application**
 
@@ -31,3 +41,9 @@ a.Web application for Visual Question answering
 b.Connect the web application to TensorFlow API
 
 ## _**Solution**_
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_10/Documentation/5.png)
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_10/Documentation/4.png)
+
+![](https://github.com/barathnl/CS5542_BDAA_LabAssignment/blob/master/Lab_Practical_10/Documentation/7.png)
